@@ -47,7 +47,7 @@ Python, Pandas, Seaborn, Matplotlib, scikit-learn, Jupyter Notebook
 pip install pandas seaborn matplotlib scikit-learn notebook
 jupyter notebook penguins_classification_clustering.ipynb
 ```
-# Develop By Meet Tailor[@MeetTailor-data](https://github.com/MeetTailor-Data)
+
 ## Author
 
 Meet Tailor
